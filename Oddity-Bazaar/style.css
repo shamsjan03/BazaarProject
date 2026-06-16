@@ -1,0 +1,136 @@
+/* =========================
+   GLOBAL STYLE
+========================= */
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f5f5;
+    color: #222;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+nav {
+    background: #111;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #d4af37;
+}
+
+/* =========================
+   PAGE TITLE
+========================= */
+
+h1 {
+    text-align: center;
+    margin-top: 30px;
+}
+
+/* =========================
+   PRODUCT CARDS
+========================= */
+
+.product {
+    background: white;
+    width: 250px;
+    display: inline-block;
+    margin: 15px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    vertical-align: top;
+    transition: 0.3s;
+}
+
+.product:hover {
+    transform: scale(1.03);
+}
+
+.product a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 12px;
+    background: #111;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.product a:hover {
+    background: #d4af37;
+    color: black;
+}
+
+/* =========================
+   FORMS (LOGIN / REGISTER)
+========================= */
+
+form {
+    width: 300px;
+    margin: 50px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #111;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #d4af37;
+    color: black;
+}
+
+/* =========================
+   CART
+========================= */
+
+.cart-item {
+    background: white;
+    margin: 10px auto;
+    padding: 10px;
+    width: 60%;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #111;
+    color: white;
+    margin-top: 40px;
+}
